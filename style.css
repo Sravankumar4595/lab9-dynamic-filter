@@ -1,0 +1,72 @@
+.section-heading{
+    margin-left: 10px;
+    color: #f60;
+    font-family: "Arial";
+}   
+
+.section-description{
+    margin-left: 10px;
+    color:white;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.service-filter-buttons .filter-btn {
+  background-color: transparent;
+  border: 1px solid #f60;
+  color: #f60;
+  padding: 10px 18px;
+  margin: 0 8px 10px;
+  border-radius: 5px;
+  font-weight: 500;
+ 
+}
+
+.service-filter-buttons .filter-btn:hover,
+.service-filter-buttons .filter-btn.active {
+  background-color: #f60;
+  color: #fff;
+}
+
+.container{
+  height: auto;
+  display: grid;
+  margin: 10px;
+  margin-bottom: 50px;
+  row-gap: 50px;
+  column-gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+.service-card {
+  width: 100%;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.service-content {
+  background-color: white;
+  border-radius: 8px;
+  padding: 25px 20px;
+  height: 100%;
+  box-shadow: 0 0 10px rgba(255, 102, 0, 0.1);
+  text-align: center;
+}
+
+.service-icon {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.service-heading {
+  color: #f60;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.service-description {
+  color: black; 
+  font-size: 13px;
+  line-height: 1.5;
+}

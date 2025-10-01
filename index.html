@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="https://cdn-icons-png.freepik.com/512/16755/16755278.png">
+    <title>Frontend Lab-09 ▪️ Sravan</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <style>
+    body{
+    background-color: black;
+    }
+    .heading{
+    margin-left: 10px;
+    color:white;
+    font-family: "Arial";
+    }   
+    @media only screen and (max-width: 620px) {
+     /* For mobile phones: */
+    .service-card {
+     width: 98%;
+    }
+   }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+<header>
+  <h2 class="heading">Frontend Lab-09: Dynamic Filter</h2>
+</header>
+ <!-- Sub Heading -->
+  <div>
+    <h2 class="section-heading">Services</h2>
+    <p class="section-description">At Delphime, we deliver end-to-end technology solutions that accelerate innovation, improve efficiency, and secure your digital future. Our expertise spans Cloud & Infrastructure, Security & Compliance, Data & AI, DevOps, Business Applications, and Collaboration.</p>
+  </div>
+ <!-- Service Buttons -->
+<div class="service-filter-buttons text-center wcu-section">
+  <button class="filter-btn" data-filter="all">All</button>
+  <button class="filter-btn" data-filter="cloud">Cloud &amp; Infra</button>
+  <button class="filter-btn" data-filter="security">Security &amp; Compliance</button>
+  <button class="filter-btn active" data-filter="apps">Business Apps, Data &amp; AI</button>
+  <button class="filter-btn" data-filter="devops">DevOps &amp; Modernization</button>
+  <button class="filter-btn" data-filter="collab">Collaboration &amp; Voice</button>
+</div>
+
+  <div class="container">
+      <!-- Cloud & Infrastructure -->
+      <div class="service-card" data-domain="cloud"  >
+        <div class="service-content">
+          <img src="https://delphime.com/wp-content/uploads/2023/01/Cloud-Migration-Icon.png" alt="Cloud Migration Icon" class="service-icon">
+          <h3 class="service-heading">Cloud Migration</h3>
+          <p class="service-description">
+            Seamless migration of infrastructure and workloads to cloud platforms with minimal disruption.
+          </p>
+        </div>
+      </div>
+      <div class="service-card" data-domain="cloud"  >
+        <div class="service-content">
+          <img src="https://delphime.com/wp-content/uploads/2023/01/Cloud-Modernization-Icon.png" alt="Cloud Modernization Icon" class="service-icon">
+          <h3 class="service-heading">Cloud Modernization</h3>
+          <p class="service-description">
+            Transform and optimize legacy systems to modern cloud-native architectures.
+          </p>
+        </div>
+      </div>
+      <div class="service-card" data-domain="cloud">
+        <div class="service-content">
+          <img src="https://delphime.com/wp-content/uploads/2023/01/Cloud-Migration-Icon.png" alt="Cloud App Dev Icon" class="service-icon">
+          <h3 class="service-heading">Cloud Application Development</h3>
+          <p class="service-description">
+            Build scalable, resilient applications in the cloud tailored to your business needs.
+          </p>
+        </div>
+      </div>
+
+      <!-- Security & Compliance -->
+      <div class="service-card" data-domain="security"  >
+        <div class="service-content">
+          <img src="https://delphime.com/wp-content/uploads/2023/01/Information-Protection-Icon.png" alt="IAM Icon" class="service-icon">
+          <h3 class="service-heading">Identity &amp; Access Management</h3>
+          <p class="service-description">
+            Control and secure user access with identity governance, SSO, and MFA implementation.
+          </p>
+        </div>
+      </div>
+      <div class="service-card" data-domain="security"  >
+        <div class="service-content">
+          <img src="https://delphime.com/wp-content/uploads/2023/01/Cloud-Security-Icon.png" alt="Cloud Security Icon" class="service-icon">
+          <h3 class="service-heading">Cloud Security</h3>
+          <p class="service-description">
+            Harden cloud infrastructure with security architectures, threat detection, and audit.
+          </p>
+        </div>
+      </div>
+      <div class="service-card" data-domain="security"  >
+        <div class="service-content">
+          <img src="https://delphime.com/wp-content/uploads/2023/01/Threat-Protection-Icon.png" alt="Threat Protection Icon" class="service-icon">
+          <h3 class="service-heading">Threat Protection &amp; Assessments</h3>
+          <p class="service-description">
+            Perform security assessments, vulnerability scanning, and continuous threat protection.
+          </p>
+        </div>
+      </div>
+
+      <!-- Business Apps, Data & AI -->
+      <div class="service-card" data-domain="apps">
+        <div class="service-content">
+          <img src="https://delphime.com/wp-content/uploads/2023/01/Data-Transformation-Consulting-Icon.png" alt="Data Transformation Icon" class="service-icon">
+          <h3 class="service-heading">Data Transformation Consulting</h3>
+          <p class="service-description">
+            Convert raw data into meaningful insights, pipelines, and integrated systems.
+          </p>
+        </div>
+      </div>
+      <div class="service-card" data-domain="apps">
+        <div class="service-content">
+          <img src="https://delphime.com/wp-content/uploads/2023/01/Enterprise-Business-Dashboarding-Icon.png" alt="Dashboard Icon" class="service-icon">
+          <h3 class="service-heading">Enterprise Business Dashboarding</h3>
+          <p class="service-description">
+            Create interactive executive dashboards and reporting for better decision-making.
+          </p>
+        </div>
+      </div>
+      <div class="service-card" data-domain="apps">
+        <div class="service-content">
+          <img src="https://delphime.com/wp-content/uploads/2023/01/Cognitive-Analytics-Machine-Learning-Artificial-Intelligence-Icon.png" alt="AI / ML Icon" class="service-icon">
+          <h3 class="service-heading">AI &amp; Machine Learning</h3>
+          <p class="service-description">
+            Deploy predictive models, AI/ML services into applications to harness intelligent insights.
+          </p>
+        </div>
+      </div>
+
+      <!-- DevOps & Modernization -->
+      <div class="service-card" data-domain="devops"  >
+        <div class="service-content">
+          <img src="https://delphime.com/wp-content/uploads/2023/01/Application-Engineering-Icon.png" alt="App Engineering Icon" class="service-icon">
+          <h3 class="service-heading">Application Engineering</h3>
+          <p class="service-description">
+            Design and build robust, maintainable applications using modern engineering practices.
+          </p>
+        </div>
+      </div>
+      <div class="service-card" data-domain="devops"  >
+        <div class="service-content">
+          <img src="https://delphime.com/wp-content/uploads/2023/01/Cloud-Application-Services-Icon.png" alt="Cloud Services Icon" class="service-icon">
+          <h3 class="service-heading">Cloud &amp; Application Services</h3>
+          <p class="service-description">
+            Ongoing service and operations support to keep your cloud and applications running smoothly.
+          </p>
+        </div>
+      </div>
+      <div class="service-card" data-domain="devops"  >
+        <div class="service-content">
+          <img src="https://delphime.com/wp-content/uploads/2023/01/Cloud-Advisory-Consulting-Icon.png" alt="Consulting Icon" class="service-icon">
+          <h3 class="service-heading">Cloud Advisory &amp; Consulting</h3>
+          <p class="service-description">
+            Strategy, architecture, and best-practice advice to guide your cloud journey.
+          </p>
+        </div>
+      </div>
+
+      <!-- Collaboration & Voice -->
+      <div class="service-card" data-domain="collab"  >
+        <div class="service-content">
+          <img src="https://delphime.com/wp-content/uploads/2023/01/SharePoint-Icon.png" alt="SharePoint Icon" class="service-icon">
+          <h3 class="service-heading">SharePoint Solutions</h3>
+          <p class="service-description">
+            Build intranet, document management, collaboration systems via SharePoint.
+          </p>
+        </div>
+      </div>
+      <div class="service-card" data-domain="collab" >
+        <div class="service-content">
+          <img src="https://delphime.com/wp-content/uploads/2023/01/Adoption-Change-Management-Icon.png" alt="Change Management Icon" class="service-icon">
+          <h3 class="service-heading">Adoption &amp; Change Management</h3>
+          <p class="service-description">
+            Train, onboard, and manage organizational change to adopt new tools and workflows.
+          </p>
+        </div>
+      </div>
+      <div class="service-card" data-domain="collab"  >
+        <div class="service-content">
+          <img src="https://delphime.com/wp-content/uploads/2023/01/Microsoft-Enterprise-Voice-Telephony-Solution-Icon.png" alt="Voice Telephony Icon" class="service-icon">
+          <h3 class="service-heading">Enterprise Voice Solutions</h3>
+          <p class="service-description">
+            Design and deploy scalable voice/telephony systems integrated with enterprise workflows.
+          </p>
+        </div>
+      </div>
+  </div>
+</body>
+</html>
